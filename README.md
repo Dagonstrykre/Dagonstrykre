@@ -1,8 +1,6 @@
 # About:
-🔭 Currently working on QMK, Network automation scripts and Bash Nonsense<br>
+🔭 Everything is changing. Know your Keyboard. <br>
 👯 I’m looking to collaborate on Interesting projects<br>
-🤝 Looking for help with Windows and microcontroller programming<br>
-🌱 Learning as much as I can<br>
 ⚡ Fun fact: Gibson Was Right
 📧 Contact a95macdonald@proton.me
 
